@@ -16,7 +16,7 @@
 ![Speciality](https://img.shields.io/badge/SPECIALITY-REAL--TIME_SYSTEMS-F6C85F?style=flat-square&labelColor=07101F)
 ![Status](https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-39E58C?style=flat-square&labelColor=07101F)
 
-### I turn AI ideas into reliable products.
+### I turn ideas into reliable products.
 
 **3+ years building applied AI and data projects** across voice intelligence, computer vision, LLM workflows, machine learning, automation, and AI-backed web systems.
 
